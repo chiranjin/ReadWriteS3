@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "locale": "en_US.UTF-8",
+  "metadata": {
+    "appmode": "python-streamlit",
+    "entrypoint": "app.py"
+  },
+  "python": {
+    "version": "3.13.5",
+    "package_manager": {
+      "name": "pip",
+      "version": "26.2",
+      "package_file": "requirements.txt"
+    }
+  },
+  "files": {
+    "requirements.txt": {
+      "checksum": "0fdcddd4846509771c0c027ca087aef3"
+    },
+    "ReadWriteS3.py": {
+      "checksum": "3041fdc60e2b656ffbdf3a1e67dea038"
+    },
+    "app.py": {
+      "checksum": "2945efae1e5e100c0643cc88be778bb5"
+    }
+  }
+}
